@@ -20,24 +20,24 @@ Phrase your response like this:
 ```
 <high level brief explanation of the state of the project as a whole, without code references (~1-3 sentences)>
 
-**Easy wins**
-1. <one very short sentence>
+**Easy wins:**
+- <one very short sentence>
 
-**Larger tasks**
-2. <one very short sentence>
+**Tasks:**
+- <one very short sentence>
 
-**Stale**
-3. <one very short sentence>
+**Stale:**
+- <one very short sentence>
 ```
 
 - **Easy wins** only need a quick answer from the user. Write each as the question they need to answer.
-- **Larger tasks** are worth continuing but need more back and forth, such as a bug or a design choice. The user decides for each one whether to work on it now, or put it on hold and close it.
+- **Tasks** are worth continuing but need more back and forth, such as a bug or a design choice. The user decides for each one whether to work on it now, or put it on hold and close it.
 - **Stale** items are explorations that went nowhere and have no well thought out idea behind them. Recommend closing them or deleting their branch, because starting again from scratch is easy.
 
 ## Style
 - Each item is one very short sentence that is easy to take in at a glance.
 - Use plain words and spell things out. No compressed or difficult words, and no code references.
-- Number the items in one running list, so the user can answer by number.
+- Use bullet points for the items.
 - Write "Nothing." under an empty group.
 
 Do not change, close or delete anything until the user says so. Let the user drive further questioning.
